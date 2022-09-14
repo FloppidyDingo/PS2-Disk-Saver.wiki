@@ -1,0 +1,49 @@
+## About this mod
+The Playstation 2 Slim models have a flaw where the glue holding the laser ribbon will get old and fail. This causes the ribbon to curl up towards your disks, eventually touching them and scratching them. A common fix is to apply more glue or replace the ribbon. This however I feel is a bandaid fix as there is still glue that can eventually go bad and the problem returns.
+
+This mod is meant to be a permanent fix for this problem. It is a shield that you attach to the laser itself that holds the ribbon down, creating a physical barrier that prevents the ribbon from touching your disks. It is simple to install, cheap, and if you have a 3D printer, easy to make yourself. This mod is a must have for your PS2 Slim, as it protects your games without hurting console functionality.
+
+## Before you start
+
+Make sure you have the following supplies:
+* Both parts of the kit: The laser cover and the ribbon shield
+* A Phillips screwdriver
+* A plastic pry tool or flathead screwdriver
+* Some form of adhesive, super glue recommended
+
+Please be sure to read this guide in its entirety before starting to prevent mistakes that could damage your console. Also verify you have the correct console. This kit is intended for the slim models SCPH-700xx to SCPH-7700x and SCPH-9000x. This mod is **NOT** intended for the fat models and the slim SCPH-7900x which do not have the laser ribbon problem.
+
+## Step 1: Access the disk drive
+You will need to remove the top of the console. I will not go over that in this guide, but you can find good instructions on how [in this ifixit guide](https://www.ifixit.com/Teardown/PlayStation+2+Slimline+Teardown-Disassembly/9694). You can stop at step 4. Your console should look like this (may vary by model):
+
+<img src="https://github.com/FloppidyDingo/FloppidyDingo.github.io/blob/master/images/PS2%20Disk%20Saver/20220725_231447.jpg" width="800" height="600">
+
+After disconnecting the disk drive ribbons, very carefully lift up the drive as shown below. Again, be **VERY CAREFUL** doing this so you don't tear the ribbon on the laser. Disconnect the ribbon at the laser and remove the drive.
+
+<img src="https://github.com/FloppidyDingo/FloppidyDingo.github.io/blob/master/images/PS2%20Disk%20Saver/20220725_231548.jpg" width="600" height="800">
+
+## Step 2: Remove the laser cover
+Flip the drive over and remove one screw as shown holding the stock cover, and remove the cover. Be sure not to lose the screw, we will be using it for later. You can save the stock cover or discard it, up to you.
+
+<img src="https://github.com/FloppidyDingo/FloppidyDingo.github.io/blob/master/images/PS2%20Disk%20Saver/20220725_231634.jpg" width="800" height="600">
+
+## Step 3: Glue in the shield
+Flip the drive over again so the laser lens is facing up. I recommend placing the shield on the laser without the glue first so you get a good idea of how it's supposed to go. Apply a small amount of glue on the underside of the flag on the shield. Glue the flag onto the side of the laser attached to the worm gear, making sure the bump is facing downward. **BE VERY CAREFUL** not to get glue on the lens. Hold it there until the glue cures enough to hold itself in place. Below are several images showing what to do.
+
+<img src="https://github.com/FloppidyDingo/FloppidyDingo.github.io/blob/master/images/PS2%20Disk%20Saver/20220725_231857.jpg" width="800" height="600">
+<img src="https://github.com/FloppidyDingo/FloppidyDingo.github.io/blob/master/images/PS2%20Disk%20Saver/20220725_231834.jpg" width="600" height="800">
+
+Shield highlighted to make it easier to see how it goes.
+
+<img src="https://github.com/FloppidyDingo/FloppidyDingo.github.io/blob/master/images/PS2%20Disk%20Saver/20220725_232141.jpg" width="600" height="800">
+
+## Step 4: Add the replacement cover
+Where you took out the stock cover, add the replacement cover, reusing the same screw from the stock one. Be careful, the plastic in the new cover is softer than the stock one, so don't screw it in too tight or you might damage the cover. You only need to turn the screw until it stops and then tighten it a tiny bit. The finished drive should look like this:
+
+<img src="https://github.com/FloppidyDingo/FloppidyDingo.github.io/blob/master/images/PS2%20Disk%20Saver/20220725_232733.jpg" width="800" height="600">
+
+## Finishing Up
+Reattach the ribbon cables, reinstall the disk drive, and put the console back together. You can refer to the ifixit guide in the first step to help with reassembly. If you are struggling to attach the laser ribbon to the laser, I recommend gently moving the laser to the outer edge so you have more slack in the ribbon to work with. Once everything is back together, power on the console and test a game. If everything works, then great! You are finished! If you are hearing grinding noises, open the console back up and make sure you lined up the shield properly. You will also get a non functioning drive if you do not install the included cover. Other than that, there isn't much that can go wrong with this mod. Your disks are now safe from that pesky laser ribbon!
+
+## Planned revisions
+The kit right now still uses glue to install. To be fair, super glue is a lot more hardy than the glue used to hold the ribbon, but it is still a potential failure point. The shield has a hole in the flag because I am planning on making a revision to the kit that removes the super glue requirement and uses a screw instead. The problem right now is finding the right screw size, as the majority of screws I have tested scrape against the top shell of the console since the screw head is too large. Once I find a screw that works, I will update the kit and this guide accordingly.
