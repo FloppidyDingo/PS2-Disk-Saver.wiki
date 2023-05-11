@@ -3,6 +3,11 @@ The Playstation 2 Slim models have a flaw where the glue holding the laser ribbo
 
 This mod is meant to be a permanent fix for this problem. It is a shield that you attach to the laser itself that holds the ribbon down, creating a physical barrier that prevents the ribbon from touching your disks. It is simple to install, cheap, and if you have a 3D printer, easy to make yourself. This mod is a must have for your PS2 Slim, as it protects your games without hurting console functionality.
 
+## A warning before you get this!
+There have been reports of an incompatibility with some PS2 7500x models. This is due to these having a different laser than other slims. Before you get this mod, please check your laser to see if it is compatible. Below is a guide to tell you which one will work.
+
+<img src="https://github.com/FloppidyDingo/FloppidyDingo.github.io/blob/master/images/PS2%20Disk%20Saver/warning.png" width="800" height="600">
+
 ## Before you start
 
 Make sure you have the following supplies:
