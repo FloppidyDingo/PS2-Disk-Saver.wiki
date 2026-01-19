@@ -4,7 +4,7 @@ The Playstation 2 Slim models have a flaw where the glue holding the laser ribbo
 This mod is meant to be a permanent fix for this problem. It is a shield that you attach to the laser itself that holds the ribbon down, creating a physical barrier that prevents the ribbon from touching your disks. It is simple to install, cheap, and if you have a 3D printer, easy to make yourself. This mod is a must have for your PS2 Slim, as it protects your games without hurting console functionality.
 
 ## A warning before you get this!
-There have been reports of an incompatibility with some PS2 7500x models. This is due to these having a different laser than other slims. Before you get this mod, please check your laser to see if it is compatible. Below is a guide to tell you which one will work.
+There have been reports of an incompatibility with some PS2 7500x models. This is due to these having a different laser than other slims. Before you get this mod, please check your laser to see if it is compatible. Below is a guide to tell you which one will work. DO NOT ask me to verify for you, I will be unable to tell off the model number alone.
 
 <img src="https://github.com/FloppidyDingo/FloppidyDingo.github.io/blob/master/images/PS2%20Disk%20Saver/warning.png" width="800" height="600">
 
@@ -49,6 +49,8 @@ Flip the drive over again so the laser lens is facing up. I recommend placing th
 Shield highlighted to make it easier to see how it goes.
 
 <img src="https://github.com/FloppidyDingo/FloppidyDingo.github.io/blob/master/images/PS2%20Disk%20Saver/20220725_232141.jpg" width="600" height="800">
+
+Please note that if you are using a premade kit, some glue variants will have the mounting hole from the screw variant. This will not affect installation, and it is actually recommended that if you do have this hole, to put a small dab of glue in the hole to better anchor it down.
 
 ## Step 3B: Attach the shield with the screw 
 Flip the drive over again so the laser lens is facing up. I recommend placing the shield on the laser without removing the backing tape (if included) to get an idea of placement. Remove the backing tape and stick the shield onto the laser at the side attached to the worm gear. Make sure the screw hole on the flag lines up with the screw hole on the back edge of the laser. This screw hole is unused normally and will be the screw point for the shield. Carefully thread in the M1.6 screw and stop when it feels finger tight. Make sure not to overtighten or you may damage the laser body, making it harder to tighten the screw correctly. If you have Threadlock Blue on hand, apply a small amount onto the threads before installing. This is recommended to prevent the screw from coming out from vibration. Below are a few images showing what to do.
