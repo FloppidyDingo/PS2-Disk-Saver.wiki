@@ -70,3 +70,20 @@ Where you took out the stock cover, add the replacement cover, reusing the same 
 
 ## Finishing Up
 Reattach the ribbon cables, reinstall the disk drive, and put the console back together. You can refer to the ifixit guide in the first step to help with reassembly. If you are struggling to attach the laser ribbon to the laser, I recommend gently moving the laser to the outer edge so you have more slack in the ribbon to work with. Once everything is back together, power on the console and test a game. If everything works, then great! You are finished! If you are hearing grinding noises, open the console back up and make sure you lined up the shield properly. You will also get a non functioning drive if you do not install the included cover. Other than that, there isn't much that can go wrong with this mod. Your disks are now safe from that pesky laser ribbon!
+
+## FAQ
+Q: I installed the mod and now my disk drive is making sounds.
+
+A: The most common cause of this is due to poor alignment causing the screw to not seat properly. There is very little room between the laser and the top shell so even a millimeter off will cause problems. The flag has a notch on the side that sits against the laser, make sure that notch is up against the metal worm gear arm and not crooked or sitting on top of the arm, as this will push the screw against the top shell. Also check to make sure the laser guard is not crooked either, if it is then it can catch on the ribbon shield when the laser parks itself or tries to read the edge of the disk. If your alignment is correct, then a much rarer cause could be due to an aftermarket laser or shell, as they are made to looser tolerances than factory originals. As factory originals arent made anymore, it is often recommended to use the glue method in this case to give the mod more clearance.
+
+Q: I printed the model and the ribbon pushes the ribbon shield upwards.
+
+A: While some upward push is normal and to be expected, excessive push is likely caused by poor material choice, this is often seen with PLA. If you are using PLA, then try using ABS or PETG. Dont panic if the shield still pushes up slightly, as long as it's not colliding with the laser guard then it will work fine.
+
+Q: Why do I need to replace the laser guard?
+
+A: The ribbon shield adds some bulk on the left side of the laser, the original guard has plastic on that side that will collide with the ribbon shield. Rather than having the user cut that part off, I opted to have them print a new guard without that part so the mod can be easily reversed if needed. If you keep the original guard, the laser wont be able to retract all the way, causing errors.
+
+Q: Why is this so fragile? I put barely any force on it and the shield broke!
+
+A: This mod has to be thin to fit in the drive without causing problems, so naturally it will be fragile. It is designed to push back the ribbon and nothing more, do your best to not put any force on the ribbon shield during install. If you purchased a kit and the shield broke, you can message me for a replacement as I know accidents happen. If you are printing and are running into issues of it breaking too easily, then try printing at a slower speed and higher temperature. The layers on the really thin parts wont fuse properly if you print too cool or too fast.
